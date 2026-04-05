@@ -21,7 +21,7 @@ Across 7 runs on identical menus, the LLM extraction layer showed significant no
 - Price extraction errors occurred in 2/7 runs (29% on one item)
 - AUTO routing rates ranged from 30–48%
 
-This confirms the validation layer is not optional — it is the core product. A purely LLM-based pipeline produces inconsistent database schemas. See the [Harbor submission PDF](./Harbor_Task_Jiawei_Final.pdf) for full analysis.
+This confirms the validation layer is not optional — it is the core product. A purely LLM-based pipeline produces inconsistent database schemas.
 
 ---
 
