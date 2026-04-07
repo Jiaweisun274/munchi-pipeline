@@ -1,7 +1,7 @@
 """
 Munchi Menu Ingestion & Validation Pipeline
 Harbor Pre-Assignment — April 2026
-Jiawei [Lastname] & [Partner], MSc Business Analytics, Aalto University
+Jiawei Sun & Catherine Barnes, MSc Business Analytics, Aalto University
 
 Problem: Munchi's "One Day Onboarding" promise requires converting raw,
 messy restaurant menus into structured database records. Currently manual.
